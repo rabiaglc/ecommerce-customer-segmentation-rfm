@@ -34,7 +34,7 @@ Segment bazında müşteri hacmi ve ciro dağılımı:
  
 ### 2. Etkileşimli Power BI Yönetim Panosu
 Dinamik filtreleme ve segment bazlı ürün tercihleri panosu:
-![Power BI Panosu](dashboard_preview.png)
+![Power BI Panosu](dashboard_preview_v2.png)
  
 ---
  
